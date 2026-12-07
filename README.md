@@ -17,7 +17,7 @@ _It reports what changed, not which pixels differ, and it gives the same verdict
   <a href="https://github.com/stiven-gjekaj/chrysoberyl/actions/workflows/determinism.yml"><img src="https://github.com/stiven-gjekaj/chrysoberyl/actions/workflows/determinism.yml/badge.svg" alt="The determinism workflow"/></a>
   <a href="https://github.com/stiven-gjekaj/chrysoberyl/actions/workflows/ci.yml"><img src="https://github.com/stiven-gjekaj/chrysoberyl/actions/workflows/ci.yml/badge.svg" alt="CI"/></a>
   <a href="https://github.com/stiven-gjekaj/chrysoberyl/releases/latest"><img src="https://img.shields.io/github/v/release/stiven-gjekaj/chrysoberyl?style=flat-square&color=blue&label=release" alt="The latest GitHub release"/></a>
-  <img src="https://img.shields.io/badge/license-MIT-green?style=flat-square" alt="MIT License"/>
+  <img src="https://img.shields.io/badge/license-gpl--3.0-green?style=flat-square" alt="GPL-3.0 License"/>
 </p>
 
 <p align="center">
@@ -230,7 +230,7 @@ records what changed. Report a security problem as
 
 ## License
 
-Released under the MIT License. See [LICENSE](LICENSE) for the full text, and
+Released under the GPL-3.0-or-later licence. Each copy and fork must keep this licence and publish its source. See [LICENSE](LICENSE) for the full text, and
 [TERMS.md](TERMS.md) for the project terms.
 
 <div align="center">
